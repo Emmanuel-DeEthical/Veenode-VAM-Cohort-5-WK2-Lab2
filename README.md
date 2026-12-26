@@ -16,10 +16,10 @@ Offline evidence-based SOC investigation lab (fictional scenario). A workstation
 
 ## Investigation Flow
 ```mermaid
-[P01] mail.exe (PID 400, AC-LT-8, 10:00:00)
-  └── [P02] document.exe (PID 500, open invoice.txt, 10:01:00)
-        └── [P03] powershell.exe (PID 600, run supplied-example.ps1, 10:01:10)
-              └── [N01] Outbound 203.0.113.88:443 (10:01:15) | Action: blocked | Bytes Sent: 0
+flowchart LR
+    P01["P01: mail.exe<br/>PID 400 · AC-LT-8 · 10:00:00"] --> P02["P02: document.exe<br/>PID 500 · open invoice.txt · 10:01:00"]
+    P02 --> P03["P03: powershell.exe<br/>PID 600 · supplied-example.ps1 · 10:01:10"]
+    P03 --> N01["N01: 203.0.113.88:443<br/>10:01:15 · blocked · 0 bytes sent"]
 ```
 
 ## Key Takeaways
