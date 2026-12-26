@@ -20,3 +20,15 @@ Offline evidence-based SOC investigation lab (fictional scenario). A workstation
   └── [P02] document.exe (PID 500, open invoice.txt, 10:01:00)
         └── [P03] powershell.exe (PID 600, run supplied-example.ps1, 10:01:10)
               └── [N01] Outbound 203.0.113.88:443 (10:01:15) | Action: blocked | Bytes Sent: 0
+
+              ## Key Takeaways
+- **PIDs are not globally unique:** Always correlate process and network logs by **host** and **timestamp**, not PID alone.
+- **Absence of evidence is not evidence of absence:** A partial log capture showing zero bytes sent does not guarantee no other connections occurred.
+- **Clear documentation matters:** Separating facts (`Observation`) from conclusions (`Interpretation`), gaps (`Uncertainty`), and ownership (`Recommended Action`) keeps incident escalations accurate and actionable.
+```
+
+## Files
+- [`worksheet.md`](worksheet.md) — Full analyst notes, evidence mapping, and verified findings.
+
+## Proof of Completion
+![Week 2 Lab 2 Result — 80/80 Gold Medal](proof-80-80.png)
